@@ -3,43 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shubham Katore | Health Informatics & Analytics</title>
+    <title>Shubham Katore | AI/ML Engineer – Healthcare AI</title>
+    <meta name="description" content="Shubham Katore – AI/ML Engineer and Junior Research Fellow at ACTREC, Tata Memorial Centre. Healthcare AI, computer vision, and clinical informatics.">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
-    
+
     <!-- Custom Styles -->
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #F9FAFB; /* Light gray background */
-            color: #374151; /* Dark gray text */
+            background-color: #F9FAFB;
+            color: #374151;
             overflow-x: hidden;
         }
-        .font-mono {
-            font-family: 'Roboto Mono', monospace;
-        }
-        /* Professional Accent Color (Blue) */
-        .highlight {
-            color: #1D4ED8; /* Deeper blue */
-        }
-        /* Clean Card Style */
+        .font-mono { font-family: 'Roboto Mono', monospace; }
+        .highlight { color: #1D4ED8; }
+
         .professional-card {
             background: #FFFFFF;
-            border: 1px solid #E5E7EB; /* Light gray border */
-            border-radius: 0.75rem; /* 12px */
+            border: 1px solid #E5E7EB;
+            border-radius: 0.75rem;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
             transition: all 0.3s ease;
         }
         .professional-card:hover {
             transform: translateY(-4px);
-            box-shadow: 0 10px 15px -3px rgba(30, 64, 175, 0.07), 0 4px 6px -4px rgba(30, 64, 175, 0.07); /* Blue-tinted shadow */
-            border-color: #93C5FD; /* Light blue border on hover */
+            box-shadow: 0 10px 15px -3px rgba(30, 64, 175, 0.07), 0 4px 6px -4px rgba(30, 64, 175, 0.07);
+            border-color: #93C5FD;
         }
-        /* Call-to-Action Button */
+        .project-link { cursor: pointer; }
+
         .cta-button {
             border: 1px solid #1D4ED8;
             color: #1D4ED8;
@@ -51,125 +48,64 @@
             font-weight: 500;
             transition: all 0.25s ease;
         }
-        .cta-button:hover {
-            background-color: #EFF6FF; /* Very light blue background */
-            color: #1E40AF;
-        }
-        
-        /* Scroll Reveal Animation */
-        .reveal {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
+        .cta-button:hover { background-color: #EFF6FF; color: #1E40AF; }
+
+        .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
         .reveal.active { opacity: 1; transform: translateY(0); }
-        
-        /* Tab Styles */
-        .tab-btn {
-            color: #6B7280; /* Medium gray */
-        }
-        .tab-btn.active { 
-            color: #1D4ED8; /* Active deep blue */
-            border-bottom-color: #1D4ED8; 
-        }
+
+        .tab-btn { color: #6B7280; }
+        .tab-btn.active { color: #1D4ED8; border-bottom-color: #1D4ED8; }
         .tab-content { display: none; }
         .tab-content.active { display: block; }
-        
-        /* Side Social Links */
-        .side-element {
-            width: 40px;
-            position: fixed;
-            bottom: 0;
-            z-index: 10;
-        }
+
+        .side-element { width: 40px; position: fixed; bottom: 0; z-index: 10; }
         .side-element.left { left: 40px; right: auto; }
         .side-element ul { list-style: none; margin: 0; padding: 0; }
         .side-element li:not(:last-child) { margin-bottom: 20px; }
-        .side-element a {
-            display: inline-block;
-            transition: all 0.25s ease;
-        }
-        .side-element a:hover {
-            transform: translateY(-3px);
-            opacity: 0.7;
-        }
-        
-        /* Mobile Close Button */
+        .side-element a { display: inline-block; transition: all 0.25s ease; }
+        .side-element a:hover { transform: translateY(-3px); opacity: 0.7; }
+
         #mobile-menu-close-button {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 44px;
-            height: 44px;
-            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            width: 44px; height: 44px; border-radius: 50%;
             transition: background-color 0.3s ease, transform 0.3s ease;
         }
-        #mobile-menu-close-button:hover {
-            background-color: rgba(29, 78, 216, 0.1);
-            transform: scale(1.1) rotate(90deg);
-        }
+        #mobile-menu-close-button:hover { background-color: rgba(29, 78, 216, 0.1); transform: scale(1.1) rotate(90deg); }
 
-        /* Profile Image Hover Effect */
         .profile-image-container {
-            position: relative;
-            group;
-            width: 100%; /* Changed to 100% for responsiveness */
-            max-width: 320px; /* Added max-width */
-            height: 320px; /* Fixed height */
-            margin-left: auto;
-            margin-right: auto;
-            cursor: pointer;
+            position: relative; width: 100%; max-width: 320px; height: 320px;
+            margin-left: auto; margin-right: auto; cursor: pointer;
         }
         .profile-image-frame {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            border-radius: 0.5rem; /* rounded-lg */
-            border: 2px solid #1D4ED8; /* Deep blue border */
-            transition: all 0.3s ease;
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            border-radius: 0.5rem; border: 2px solid #1D4ED8; transition: all 0.3s ease;
         }
         .profile-image-wrapper {
-            position: relative;
-            width: 100%;
-            height: 100%;
-            border-radius: 0.5rem; /* rounded-lg */
-            overflow: hidden;
+            position: relative; width: 100%; height: 100%; border-radius: 0.5rem; overflow: hidden;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
-            transform: translate(0, 0);
-            transition: all 0.3s ease;
+            transform: translate(0, 0); transition: all 0.3s ease;
         }
-        .profile-image-container:hover .profile-image-frame {
-            transform: translate(12px, 12px);
-        }
-        .profile-image-container:hover .profile-image-wrapper {
-            transform: translate(-12px, -12px);
-        }
-        
-        /* Skill Tag Colors */
+        .profile-image-container:hover .profile-image-frame { transform: translate(12px, 12px); }
+        .profile-image-container:hover .profile-image-wrapper { transform: translate(-12px, -12px); }
+
         .skill-tag-ai { background-color: #DBEAFE; color: #1E40AF; }
+        .skill-tag-cv { background-color: #FCE7F3; color: #9D174D; }
+        .skill-tag-genai { background-color: #EDE9FE; color: #5B21B6; }
+        .skill-tag-ops { background-color: #CFFAFE; color: #155E75; }
+        .skill-tag-data { background-color: #FFE4E6; color: #9F1239; }
         .skill-tag-health { background-color: #D1FAE5; color: #065F46; }
         .skill-tag-core { background-color: #FEF3C7; color: #92400E; }
         .skill-tag-db { background-color: #E0E7FF; color: #3730A3; }
 
+        @media (max-width: 1024px) { .side-element { display: none; } }
 
-        /* Hide side elements on medium screens and down */
-        @media (max-width: 1024px) {
-            .side-element { display: none; }
-        }
-        
-        /* Adjust image container size for "About" section */
-        #about .profile-image-container {
-            max-width: 256px;
-            height: 256px;
-        }
+        #about .profile-image-container { max-width: 256px; height: 256px; }
 
-        /* Experience Section background */
-        #experience {
-            background-color: #FDFBF5; /* A subtle, warm beige */
-            position: relative;
-            overflow: hidden;
+        #experience { background-color: #FDFBF5; position: relative; overflow: hidden; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal { opacity: 1; transform: none; transition: none; }
+            .professional-card, .professional-card:hover { transition: none; transform: none; }
         }
     </style>
 </head>
@@ -180,48 +116,42 @@
         <ul class="flex flex-col items-center">
             <li><a href="https://github.com/shubham12-bit896" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="#181717" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></li>
             <li><a href="https://www.linkedin.com/in/shubham-katore-a80936279" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="#0A66C2" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></li>
-             <li><a href="mailto:shubhamkatore712@gmail.com" aria-label="Email"><svg class="w-6 h-6" fill="#4B5563" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg></a></li>
+            <li><a href="mailto:shubhamkatore712@gmail.com" aria-label="Email"><svg class="w-6 h-6" fill="#4B5563" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg></a></li>
         </ul>
     </div>
-    
+
     <!-- Header / Nav -->
-     <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
-         <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-             <div class="flex items-center justify-between h-16">
-                 <!-- Logo -->
-                 <a href="#" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center text-xl font-bold text-white font-mono hover:bg-blue-800 transition-colors flex-shrink-0" aria-label="Home">
-                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                 </a>
-                 
-                 <!-- Desktop Nav -->
-                 <nav class="hidden md:flex items-center space-x-8 text-gray-700">
-                     <a href="#about" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">About</a>
-                     <a href="#experience" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Experience</a>
-                     <a href="#education" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Education</a>
-                     <a href="#projects" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Projects</a>
-                     <a href="#skills" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Skills</a>
-                     <a href="#contact" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Contact</a>
-                 </nav>
-                 
-                 <!-- Mobile Menu Button -->
-                 <button id="mobile-menu-button" class="md:hidden text-blue-700 z-50">
-                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
-                 </button>
-             </div>
-         </div>
-         <!-- Mobile Menu -->
-         <div id="mobile-menu" class="hidden md:hidden fixed top-0 left-0 w-full h-screen bg-white flex flex-col items-center justify-center space-y-8 text-xl">
-             <button id="mobile-menu-close-button" class="absolute top-6 right-6 text-gray-600 hover:text-blue-700">
-                 <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-             </button>
-             <a href="#about" class="mobile-link text-gray-700">About</a>
-             <a href="#experience" class="mobile-link text-gray-700">Experience</a>
-             <a href="#education" class="mobile-link text-gray-700">Education</a>
-             <a href="#projects" class="mobile-link text-gray-700">Projects</a>
-             <a href="#skills" class="mobile-link text-gray-700">Skills</a>
-              <a href="#contact" class="mobile-link highlight border border-current px-6 py-2 rounded-full">Contact</a>
-         </div>
-     </header>
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#" class="w-10 h-10 bg-blue-700 rounded-full flex items-center justify-center text-xl font-bold text-white font-mono hover:bg-blue-800 transition-colors flex-shrink-0" aria-label="Home">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </a>
+                <nav class="hidden md:flex items-center space-x-8 text-gray-700">
+                    <a href="#about" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">About</a>
+                    <a href="#experience" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Experience</a>
+                    <a href="#education" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Education</a>
+                    <a href="#projects" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Projects</a>
+                    <a href="#skills" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Skills</a>
+                    <a href="#contact" class="hover:text-blue-700 transition-colors duration-300 text-sm font-medium">Contact</a>
+                </nav>
+                <button id="mobile-menu-button" class="md:hidden text-blue-700 z-50" aria-label="Open menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden fixed top-0 left-0 w-full h-screen bg-white flex flex-col items-center justify-center space-y-8 text-xl">
+            <button id="mobile-menu-close-button" class="absolute top-6 right-6 text-gray-600 hover:text-blue-700" aria-label="Close menu">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <a href="#about" class="mobile-link text-gray-700">About</a>
+            <a href="#experience" class="mobile-link text-gray-700">Experience</a>
+            <a href="#education" class="mobile-link text-gray-700">Education</a>
+            <a href="#projects" class="mobile-link text-gray-700">Projects</a>
+            <a href="#skills" class="mobile-link text-gray-700">Skills</a>
+            <a href="#contact" class="mobile-link highlight border border-current px-6 py-2 rounded-full">Contact</a>
+        </div>
+    </header>
 
     <!-- Hero Section -->
     <section id="hero" class="relative min-h-screen flex items-center justify-center pt-24" style="background: radial-gradient(ellipse at top left, #FFFFFF 60%, #F0F5FF 100%);">
@@ -229,9 +159,9 @@
             <div class="max-w-3xl">
                 <p class="font-mono mb-4 text-blue-700">Hi, my name is</p>
                 <h1 id="user-name" class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-4 leading-tight">Shubham Katore.</h1>
-                <h2 id="user-title" class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-600 mb-8">I build solutions at the intersection of health and technology.</h2>
+                <h2 id="user-title" class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-600 mb-8">I build AI solutions at the intersection of health and technology.</h2>
                 <p id="user-summary" class="max-w-xl text-gray-600 text-base md:text-lg">
-                    I'm a passionate healthcare technologist with a background in Medical Imaging, currently pursuing an MSc in Health Informatics. I specialize in applying data analytics and machine learning to solve real-world problems in clinical diagnostics and healthcare operations.
+                    I'm an AI/ML Engineer and Junior Research Fellow at ACTREC, Tata Memorial Centre, with a background in Medical Imaging and a Master's in Health Informatics &amp; Analytics. I build and deploy deep learning and computer vision systems for clinical diagnostics, including an automated karyotyping platform used in a cytogenetics lab.
                 </p>
                 <div class="mt-12 flex flex-col items-start">
                     <a href="#projects" class="cta-button">Check out my work!</a>
@@ -241,9 +171,9 @@
                             <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                         </a>
                         <a href="https://www.linkedin.com/in/shubham-katore-a80936279" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-[#0A66C2] hover:opacity-70 transition-opacity">
-                           <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
                         </a>
-                         <a href="mailto:shubhamkatore712@gmail.com" aria-label="Email" class="text-[#4B5563] hover:opacity-70 transition-opacity">
+                        <a href="mailto:shubhamkatore712@gmail.com" aria-label="Email" class="text-[#4B5563] hover:opacity-70 transition-opacity">
                             <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/></svg>
                         </a>
                     </div>
@@ -267,8 +197,8 @@
                     </div>
                     <div id="about-me" class="tab-content active space-y-4 text-base text-gray-600">
                         <p>Hello! I'm Shubham, a technologist driven by a passion for improving healthcare through innovation. My journey began in medical imaging, where I gained hands-on experience with technologies like CT, MRI, and X-ray, and saw firsthand the critical role data plays in patient outcomes.</p>
-                        <p>This experience led me to pursue a Master's in Health Informatics & Analytics, where I'm deepening my skills in Python, SQL, and machine learning. I'm fascinated by the potential of AI to revolutionize diagnostics, from analyzing medical images to streamlining hospital workflows with predictive analytics.</p>
-                        <p>I thrive on bridging the gap between clinical needs and technical solutions. My goal is to create tools that are not only powerful but also intuitive and impactful for both patients and providers.</p>
+                        <p>That experience led me to a Master's in Health Informatics &amp; Analytics, and now to applied AI research at ACTREC, Tata Memorial Centre. I work on deep learning for medical imaging, from chromosome detection and classification (YOLOv8, Swin Transformer) to deploying clinical applications that researchers use every day.</p>
+                        <p>I thrive on bridging the gap between clinical needs and technical solutions. My goal is to create tools that are not only powerful but also reliable, interpretable, and useful for both patients and providers.</p>
                     </div>
                     <div id="philosophy" class="tab-content space-y-4 text-base text-gray-600">
                         <p>I believe that technology should serve humanity, and nowhere is this more critical than in healthcare. My philosophy is rooted in a patient-centric approach: every line of code I write, every system I design, is ultimately aimed at improving an individual's health journey and outcomes.</p>
@@ -276,13 +206,11 @@
                     </div>
                 </div>
                 <div class="w-full lg:w-2/5 mx-auto">
-                    <!-- Simplified Profile Image Effect -->
                     <div class="profile-image-container">
                         <div class="profile-image-frame"></div>
                         <div class="profile-image-wrapper">
-                            <!-- UPDATED: Simplified URL and removed onerror -->
-                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA==" 
-                                 alt="Health professional analyzing data on a laptop" 
+                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA=="
+                                 alt="Health professional analyzing data on a laptop"
                                  class="w-full h-full object-cover object-center">
                         </div>
                     </div>
@@ -297,16 +225,46 @@
                 <span class="h-px bg-gray-300 flex-grow ml-6"></span>
             </h2>
             <div class="max-w-3xl relative z-10">
-                <div class="relative border-l-2 border-gray-300 ml-4 pl-8 py-4">
-                    <div class="absolute -left-[10px] top-5 w-4 h-4 bg-blue-700 rounded-full border-4 border-white"></div>
-                    <h3 class="text-xl font-bold text-gray-800">Radiology Trainee</h3>
-                    <p class="text-md font-medium text-gray-700 mb-2">Saint George hospital | CSMT</p>
-                    <p class="text-sm font-mono text-gray-500 mb-4">November 2022 - April 2023</p>
-                    <ul class="list-disc list-outside ml-5 space-y-2 text-base text-gray-600">
-                        <li>Assisted in CT, MRI, and X-ray procedures, ensuring adherence to safety protocols.</li>
-                        <li>Managed DICOM images using PACS and supported RIS/EMR workflows.</li>
-                        <li>Implemented a quality control system that enhanced diagnostic accuracy by 15% and reduced equipment downtime by 20%.</li>
-                    </ul>
+                <div class="relative border-l-2 border-gray-300 ml-4">
+
+                    <!-- Junior Research Fellow -->
+                    <div class="relative pl-8 py-4">
+                        <div class="absolute -left-[10px] top-5 w-4 h-4 bg-blue-700 rounded-full border-4 border-white"></div>
+                        <h3 class="text-xl font-bold text-gray-800">Junior Research Fellow (AI/ML)</h3>
+                        <p class="text-md font-medium text-gray-700 mb-2">ACTREC, Tata Memorial Centre | Navi Mumbai</p>
+                        <p class="text-sm font-mono text-gray-500 mb-4">May 2026 - Present</p>
+                        <ul class="list-disc list-outside ml-5 space-y-2 text-base text-gray-600">
+                            <li>Deploy, maintain, and scale the Flask-based automated karyotyping application (YOLOv8 + Swin Transformer) for clinical cytogenetics use.</li>
+                            <li>Build medical image analysis pipelines covering model retraining, performance monitoring, and data versioning.</li>
+                            <li>Partner with oncologists and researchers to define AI use cases and develop reliable, interpretable AI tools for cancer research.</li>
+                        </ul>
+                    </div>
+
+                    <!-- AI Research Trainee -->
+                    <div class="relative pl-8 py-4 mt-6">
+                        <div class="absolute -left-[10px] top-5 w-4 h-4 bg-blue-700 rounded-full border-4 border-white"></div>
+                        <h3 class="text-xl font-bold text-gray-800">AI Research Trainee (Deep Learning – Medical Imaging)</h3>
+                        <p class="text-md font-medium text-gray-700 mb-2">ACTREC, Tata Memorial Centre | Mumbai</p>
+                        <p class="text-sm font-mono text-gray-500 mb-4">December 2025 - April 2026</p>
+                        <ul class="list-disc list-outside ml-5 space-y-2 text-base text-gray-600">
+                            <li>Developed an automated karyotyping pipeline (YOLOv8 segmentation, Swin Transformer classification) with 92% classification accuracy and 40% less analysis time.</li>
+                            <li>Designed preprocessing (normalization, augmentation, validation) that improved robustness by 25% and reduced false positives; stratified sampling lifted minority-class accuracy by 18%.</li>
+                            <li>Built a Flask clinical application with real-time visualization (3× faster sample processing, adopted for daily lab use) and an annotation tool that cut manual labeling by 60%.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Radiology Trainee -->
+                    <div class="relative pl-8 py-4 mt-6">
+                        <div class="absolute -left-[10px] top-5 w-4 h-4 bg-blue-700 rounded-full border-4 border-white"></div>
+                        <h3 class="text-xl font-bold text-gray-800">Radiology Trainee</h3>
+                        <p class="text-md font-medium text-gray-700 mb-2">Saint George hospital | CSMT</p>
+                        <p class="text-sm font-mono text-gray-500 mb-4">November 2022 - April 2023</p>
+                        <ul class="list-disc list-outside ml-5 space-y-2 text-base text-gray-600">
+                            <li>Assisted in CT, MRI, and X-ray procedures, ensuring adherence to safety protocols.</li>
+                            <li>Managed DICOM images using PACS and supported RIS/EMR workflows.</li>
+                            <li>Implemented a quality control system that enhanced diagnostic accuracy by 15% and reduced equipment downtime by 20%.</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </section>
@@ -317,33 +275,27 @@
                 <span class="highlight mr-4 text-xl sm:text-2xl">03.</span> Education
                 <span class="h-px bg-gray-300 flex-grow ml-6"></span>
             </h2>
-            <p class="text-lg text-gray-700 mb-10 max-w-3xl font-medium">
-                And Certifications
-            </p>
+            <p class="text-lg text-gray-700 mb-10 max-w-3xl font-medium">And Certifications</p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- MSc -->
                 <div class="professional-card p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-800">MSc in Health Informatics & Analytics</h3>
+                    <h3 class="text-xl font-bold text-gray-800">MSc in Health Informatics &amp; Analytics</h3>
                     <p class="highlight text-md font-medium my-2">The Apollo University, Chittoor</p>
-                    <p class="text-sm font-mono text-gray-500 mb-3">Pursuing (Expected 2026) | 9.75 CGPA</p>
-                    <p class="text-sm text-gray-600">Case study on the evolution of AI in medical imaging (CNNs vs. Vision Transformers).</p>
+                    <p class="text-sm font-mono text-gray-500 mb-3">Sep 2024 - May 2026 | 9.75 CGPA</p>
+                    <p class="text-sm text-gray-600">Research on the evolution of AI in medical imaging (CNNs vs. Vision Transformers): inference optimization and clinical deployment strategies.</p>
                 </div>
-                <!-- BSc -->
                 <div class="professional-card p-6 rounded-lg">
                     <h3 class="text-xl font-bold text-gray-800">BSc in Medical Imaging Technology</h3>
-                    <p class="highlight text-md font-medium my-2">Tata Institute of Social Science, Mumbai</p>
-                    <p class="text-sm font-mono text-gray-500 mb-3">Graduated 2024 | 7.7 GPA</p>
+                    <p class="highlight text-md font-medium my-2">Tata Institute of Social Sciences, Mumbai</p>
+                    <p class="text-sm font-mono text-gray-500 mb-3">Sep 2021 - Apr 2024 | 7.7 GPA</p>
                     <p class="text-sm text-gray-600">Served as a community health camp volunteer.</p>
                 </div>
-                <!-- Cert 1 -->
                 <div class="professional-card p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-800">Fundamentals of Machine Learning</h3>
+                    <h3 class="text-xl font-bold text-gray-800">Machine Learning for Healthcare</h3>
                     <p class="highlight text-md font-medium my-2">Coursera | Stanford Online</p>
-                    <p class="text-sm text-gray-600">Specialized in ML applications for healthcare data.</p>
+                    <p class="text-sm text-gray-600">Completed 2024. Specialized in ML applications for healthcare data.</p>
                 </div>
-                <!-- Cert 2 -->
                 <div class="professional-card p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-800">AI in Healthcare</h3>
+                    <h3 class="text-xl font-bold text-gray-800">AI in Healthcare Specialization</h3>
                     <p class="highlight text-md font-medium my-2">Coursera | Stanford Online</p>
                     <p class="text-sm text-gray-600">Completed 2024. Focused on ethical AI and clinical integration.</p>
                 </div>
@@ -357,23 +309,70 @@
                 <span class="h-px bg-gray-300 flex-grow ml-6"></span>
             </h2>
             <p class="text-sm text-gray-500 italic mb-10 max-w-3xl">
-                Note: Projects are hosted on free services and may take 30-60 seconds to load as they wake from sleep.
+                Note: Live demos are hosted on free services and may take 30-60 seconds to load as they wake from sleep. Some projects are not public.
             </p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                
-                <!-- Project Card 1: Pulmonology EMR -->
-                <div class="professional-card overflow-hidden flex flex-col group" onclick="window.open('https://pulmonology-app-2.onrender.com/', '_blank')">
+
+                <!-- NEW: Automated Karyotyping Platform (no link) -->
+                <div class="professional-card overflow-hidden flex flex-col group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://placehold.co/600x360/E0E7FF/1E40AF?text=Automated+Karyotyping" class="w-full h-48 object-cover" alt="Automated Karyotyping Platform">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div>
+                            <p class="highlight font-mono text-sm font-medium">Clinical Deployment</p>
+                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Automated Karyotyping Platform</h3>
+                            <p class="text-sm text-gray-600 flex-grow">
+                                A Flask-based clinical cytogenetics platform that automates chromosome detection, classification, and karyotype generation from microscopy images. Deployed for clinical lab use at ACTREC.
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-4">
+                            <ul class="flex flex-wrap gap-2 text-xs font-mono text-blue-800">
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">YOLOv8</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">Swin Transformer</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">PyTorch</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">Flask</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NEW: Malaria Cell Classification (no link) -->
+                <div class="professional-card overflow-hidden flex flex-col group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://placehold.co/600x360/E0E7FF/1E40AF?text=Malaria+Cell+Classification" class="w-full h-48 object-cover" alt="Malaria Cell Classification">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div>
+                            <p class="highlight font-mono text-sm font-medium">Deep Learning</p>
+                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Malaria Cell Classification</h3>
+                            <p class="text-sm text-gray-600 flex-grow">
+                                A CNN classifier reaching 94% accuracy (F1 0.94) on 27,558 blood smear images, with Grad-CAM explainability and a Dockerized Flask REST API serving predictions in under one second.
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-4">
+                            <ul class="flex flex-wrap gap-2 text-xs font-mono text-blue-800">
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">CNN</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">TensorFlow</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">Grad-CAM</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">Flask</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">Docker</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pulmonology EMR -->
+                <div class="professional-card project-link overflow-hidden flex flex-col group" onclick="window.open('https://pulmonology-app-2.onrender.com/', '_blank')">
                     <div class="relative overflow-hidden">
                         <img src="https://placehold.co/600x360/E0E7FF/1E40AF?text=Pulmonology+EMR" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" alt="Pulmonology EMR Screenshot">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <div>
                             <p class="highlight font-mono text-sm font-medium">Featured Project</p>
-                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">
-                                Pulmonology Department EMR
-                            </h3>
+                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">Pulmonology Department EMR</h3>
                             <p class="text-sm text-gray-600 flex-grow">
-                                An enterprise-grade Flask application for a hospital's pulmonology department, featuring role-based access, ML-powered COPD risk prediction, and an integrated Gemini AI clinical assistant.
+                                An enterprise-grade Flask application for a hospital's pulmonology department, featuring role-based access, ML-powered COPD risk prediction (92% accuracy, AUC 0.89), and an integrated Gemini AI clinical assistant.
                             </p>
                         </div>
                         <div class="mt-auto pt-4">
@@ -381,24 +380,46 @@
                                 <li class="bg-blue-100 px-3 py-1 rounded-full">Flask</li>
                                 <li class="bg-blue-100 px-3 py-1 rounded-full">Python</li>
                                 <li class="bg-blue-100 px-3 py-1 rounded-full">SQLAlchemy</li>
-                                <li class="bg-blue-100 px-3 py-1 rounded-full">Scikit-learn</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">XGBoost</li>
                                 <li class="bg-blue-100 px-3 py-1 rounded-full">Gemini API</li>
                             </ul>
                         </div>
                     </div>
                 </div>
 
-                <!-- Project Card 2: Medical Insurance Prediction -->
-                <div class="professional-card overflow-hidden flex flex-col group" onclick="window.open('https://medical-insurance-cost-prediction-model.streamlit.app/', '_blank')">
+                <!-- NEW: Healthcare Data Pipeline & ETL (no link) -->
+                <div class="professional-card overflow-hidden flex flex-col group">
+                    <div class="relative overflow-hidden">
+                        <img src="https://placehold.co/600x360/E0E7FF/1E40AF?text=Healthcare+ETL+Pipeline" class="w-full h-48 object-cover" alt="Healthcare Data Pipeline and ETL System">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div>
+                            <p class="highlight font-mono text-sm font-medium">Data Engineering</p>
+                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3">Healthcare Data Pipeline &amp; ETL System</h3>
+                            <p class="text-sm text-gray-600 flex-grow">
+                                An ETL pipeline that loads EHR/FHIR datasets into a normalized SQL schema for 5× faster queries, with schema checks and outlier detection that cut data quality issues by 85% (90% unit test coverage).
+                            </p>
+                        </div>
+                        <div class="mt-auto pt-4">
+                            <ul class="flex flex-wrap gap-2 text-xs font-mono text-blue-800">
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">Python</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">SQL</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">FHIR API</li>
+                                <li class="bg-blue-100 px-3 py-1 rounded-full">Pandas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medical Insurance Prediction -->
+                <div class="professional-card project-link overflow-hidden flex flex-col group" onclick="window.open('https://medical-insurance-cost-prediction-model.streamlit.app/', '_blank')">
                     <div class="relative overflow-hidden">
                         <img src="https://placehold.co/600x360/E0E7FF/1E40AF?text=Insurance+Prediction" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" alt="Medical Insurance Cost Prediction Screenshot">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <div>
                             <p class="highlight font-mono text-sm font-medium">Machine Learning App</p>
-                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">
-                                Medical Insurance Cost Prediction
-                            </h3>
+                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">Medical Insurance Cost Prediction</h3>
                             <p class="text-sm text-gray-600 flex-grow">
                                 A web application that leverages machine learning to predict medical insurance costs based on user inputs, aiding in financial planning.
                             </p>
@@ -414,17 +435,15 @@
                     </div>
                 </div>
 
-                <!-- Project Card 3: AI Radiology Health -->
-                <div class="professional-card overflow-hidden flex flex-col group" onclick="window.open('https://ai-radiology-health.streamlit.app/', '_blank')">
+                <!-- AI Radiology Health -->
+                <div class="professional-card project-link overflow-hidden flex flex-col group" onclick="window.open('https://ai-radiology-health.streamlit.app/', '_blank')">
                     <div class="relative overflow-hidden">
                         <img src="https://placehold.co/600x360/E0E7FF/1E40AF?text=AI+Radiology" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" alt="AI Radiology Health Screenshot">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <div>
                             <p class="highlight font-mono text-sm font-medium">Deep Learning App</p>
-                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">
-                                AI-Powered Radiology Assistant
-                            </h3>
+                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">AI-Powered Radiology Assistant</h3>
                             <p class="text-sm text-gray-600 flex-grow">
                                 An intelligent system that assists radiologists by analyzing chest X-rays to detect pneumonia, utilizing a deep learning model for high accuracy.
                             </p>
@@ -439,17 +458,15 @@
                     </div>
                 </div>
 
-                <!-- Project Card 4: GemChat Pro -->
-                <div class="professional-card overflow-hidden flex flex-col group" onclick="window.open('https://gemchat-pro.streamlit.app/', '_blank')">
+                <!-- GemChat Pro -->
+                <div class="professional-card project-link overflow-hidden flex flex-col group" onclick="window.open('https://gemchat-pro.streamlit.app/', '_blank')">
                     <div class="relative overflow-hidden">
                         <img src="https://placehold.co/600x360/E0E7FF/1E40AF?text=GemChat+Pro" class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300" alt="GemChat Pro Screenshot">
                     </div>
                     <div class="p-6 flex flex-col flex-grow">
                         <div>
                             <p class="highlight font-mono text-sm font-medium">Generative AI App</p>
-                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">
-                                GemChat Pro
-                            </h3>
+                            <h3 class="text-xl font-bold text-gray-800 mt-2 mb-3 group-hover:text-blue-700 transition-colors">GemChat Pro</h3>
                             <p class="text-sm text-gray-600 flex-grow">
                                 A versatile, multi-modal chatbot powered by the Gemini Pro and Vision APIs, capable of engaging in text-based conversations and analyzing images.
                             </p>
@@ -466,7 +483,6 @@
             </div>
         </section>
 
-
         <!-- Skills Section -->
         <section id="skills" class="py-20 sm:py-24 md:py-28 reveal">
             <h2 class="text-2xl sm:text-3xl font-bold mb-12 flex items-center text-gray-800">
@@ -474,53 +490,105 @@
                 <span class="h-px bg-gray-300 flex-grow ml-6"></span>
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Category 1: AI & ML -->
+
                 <div class="professional-card p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-800 mb-6 highlight">AI & Machine Learning</h3>
+                    <h3 class="text-xl font-bold mb-6 highlight">AI &amp; Machine Learning</h3>
                     <div class="flex flex-wrap gap-3">
                         <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Python</span>
-                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Scikit-learn</span>
+                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">PyTorch</span>
                         <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">TensorFlow</span>
                         <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Keras</span>
-                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Pandas</span>
-                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">NumPy</span>
-                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Seaborn</span>
-                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Generative AI</span>
-                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Matplotlib</span>
+                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">Scikit-learn</span>
+                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">XGBoost</span>
+                        <span class="skill-tag-ai px-3 py-1 rounded-full font-medium text-sm">LightGBM</span>
                     </div>
                 </div>
 
-                <!-- Category 2: Health Informatics -->
                 <div class="professional-card p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-800 mb-6 highlight">Health Informatics</h3>
+                    <h3 class="text-xl font-bold mb-6 highlight">Computer Vision</h3>
                     <div class="flex flex-wrap gap-3">
-                         <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">HL7/FHIR</span>
-                         <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">DICOM</span>
-                         <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">RIS/PACS</span>
-                         <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">EMR Workflows</span>
-                         <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">HIPAA</span>
-                         <span class."skill-tag-health px-3 py-1 rounded-full font-medium text-sm">Clinical Data</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">YOLO</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">Swin Transformer</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">Vision Transformers (ViT)</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">CNN</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">ResNet</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">Image Segmentation</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">Object Detection</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">Transfer Learning</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">Grad-CAM</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">OpenCV</span>
+                        <span class="skill-tag-cv px-3 py-1 rounded-full font-medium text-sm">Medical Imaging</span>
                     </div>
                 </div>
 
-                <!-- Category 3: Web & App Development -->
                 <div class="professional-card p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-800 mb-6 highlight">Web & App Development</h3>
+                    <h3 class="text-xl font-bold mb-6 highlight">Generative AI &amp; NLP</h3>
                     <div class="flex flex-wrap gap-3">
-                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">HTML5 & CSS3</span>
+                        <span class="skill-tag-genai px-3 py-1 rounded-full font-medium text-sm">LLM Integration</span>
+                        <span class="skill-tag-genai px-3 py-1 rounded-full font-medium text-sm">Prompt Engineering</span>
+                        <span class="skill-tag-genai px-3 py-1 rounded-full font-medium text-sm">RAG</span>
+                        <span class="skill-tag-genai px-3 py-1 rounded-full font-medium text-sm">Chatbot Development</span>
+                        <span class="skill-tag-genai px-3 py-1 rounded-full font-medium text-sm">Text Processing</span>
+                    </div>
+                </div>
+
+                <div class="professional-card p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-6 highlight">MLOps &amp; Deployment</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-tag-ops px-3 py-1 rounded-full font-medium text-sm">Model Deployment</span>
+                        <span class="skill-tag-ops px-3 py-1 rounded-full font-medium text-sm">Model Monitoring</span>
+                        <span class="skill-tag-ops px-3 py-1 rounded-full font-medium text-sm">CI/CD</span>
+                        <span class="skill-tag-ops px-3 py-1 rounded-full font-medium text-sm">Docker</span>
+                        <span class="skill-tag-ops px-3 py-1 rounded-full font-medium text-sm">AWS</span>
+                        <span class="skill-tag-ops px-3 py-1 rounded-full font-medium text-sm">Git &amp; GitHub</span>
+                    </div>
+                </div>
+
+                <div class="professional-card p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-6 highlight">Data Engineering &amp; Analytics</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">Pandas</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">NumPy</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">ETL Pipelines</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">Feature Engineering</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">EDA</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">Statistical Analysis</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">Matplotlib</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">Seaborn</span>
+                        <span class="skill-tag-data px-3 py-1 rounded-full font-medium text-sm">Power BI</span>
+                    </div>
+                </div>
+
+                <div class="professional-card p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-6 highlight">Health Informatics</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">HL7/FHIR</span>
+                        <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">DICOM</span>
+                        <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">RIS/PACS</span>
+                        <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">EHR/EMR</span>
+                        <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">Clinical Workflows</span>
+                        <span class="skill-tag-health px-3 py-1 rounded-full font-medium text-sm">HIPAA</span>
+                    </div>
+                </div>
+
+                <div class="professional-card p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-6 highlight">Web &amp; App Development</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">Flask</span>
+                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">FastAPI</span>
+                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">REST API</span>
+                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">Streamlit</span>
+                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">HTML5 &amp; CSS3</span>
                         <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">JavaScript</span>
                         <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">Tailwind CSS</span>
-                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">Flask</span>
-                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">Streamlit</span>
-                        <span class="skill-tag-core px-3 py-1 rounded-full font-medium text-sm">Git & GitHub</span>
                     </div>
                 </div>
-                
-                <!-- Category 4: Database Technologies -->
+
                 <div class="professional-card p-6 rounded-lg">
-                    <h3 class="text-xl font-bold text-gray-800 mb-6 highlight">Database Technologies</h3>
+                    <h3 class="text-xl font-bold mb-6 highlight">Database Technologies</h3>
                     <div class="flex flex-wrap gap-3">
                         <span class="skill-tag-db px-3 py-1 rounded-full font-medium text-sm">SQL</span>
+                        <span class="skill-tag-db px-3 py-1 rounded-full font-medium text-sm">PostgreSQL</span>
                         <span class="skill-tag-db px-3 py-1 rounded-full font-medium text-sm">SQLite</span>
                         <span class="skill-tag-db px-3 py-1 rounded-full font-medium text-sm">SQLAlchemy</span>
                         <span class="skill-tag-db px-3 py-1 rounded-full font-medium text-sm">Database Design</span>
@@ -529,29 +597,26 @@
             </div>
         </section>
 
-
         <!-- Contact Section -->
         <section id="contact" class="py-20 sm:py-24 md:py-28 text-center max-w-xl mx-auto reveal">
-              <h2 class="text-2xl sm:text-3xl font-bold mb-4 flex-col items-center">
-                   <span class="highlight mr-2 text-xl sm:text-2xl font-mono block mb-2">What's Next?</span>
-                   <span class="text-4xl text-gray-900 block">Get In Touch</span>
-              </h2>
-              <p class="mb-8 text-base text-gray-600">I'm actively seeking opportunities to apply my skills to challenging problems in health informatics. Whether you have aquestion, a project idea, or just want to connect, my inbox is always open. I'll do my best to get back to you!</p>
-              <a href="mailto:shubhamkatore712@gmail.com" class="cta-button inline-block">
-                   Say Hello
-              </a>
+            <h2 class="text-2xl sm:text-3xl font-bold mb-4 flex-col items-center">
+                <span class="highlight mr-2 text-xl sm:text-2xl font-mono block mb-2">What's Next?</span>
+                <span class="text-4xl text-gray-900 block">Get In Touch</span>
+            </h2>
+            <p class="mb-8 text-base text-gray-600">I'm actively seeking opportunities to apply my skills to challenging problems in healthcare AI and health informatics. Whether you have a question, a project idea, or just want to connect, my inbox is always open. I'll do my best to get back to you!</p>
+            <a href="mailto:shubhamkatore712@gmail.com" class="cta-button inline-block">Say Hello</a>
         </section>
     </main>
 
     <footer class="max-w-7xl mx-auto px-6 md:px-8 text-center py-8 text-sm text-gray-500 font-mono">
-        <div>Designed & Built by Shubham Katore</div>
-        <div class="mt-2">© 2025 Shubham Katore. All Rights Reserved.</div>
+        <div>Designed &amp; Built by Shubham Katore</div>
+        <div class="mt-2">© 2026 Shubham Katore. All Rights Reserved.</div>
     </footer>
-    
+
     <!-- JavaScript for UI Interactions -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            
+
             // --- Header Scroll Effect ---
             const navbar = document.getElementById('navbar');
             window.addEventListener('scroll', () => {
@@ -567,22 +632,21 @@
             const mobileMenu = document.getElementById('mobile-menu');
             const mobileLinks = document.querySelectorAll('.mobile-link');
             const mobileMenuCloseButton = document.getElementById('mobile-menu-close-button');
-            
+
             mobileMenuButton.addEventListener('click', () => mobileMenu.classList.remove('hidden'));
             mobileMenuCloseButton.addEventListener('click', () => mobileMenu.classList.add('hidden'));
             mobileLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
 
             // --- Scroll Reveal Logic ---
             function reveal() {
-                const reveals = document.querySelectorAll('.reveal');
-                reveals.forEach(reveal => {
-                    if (reveal.getBoundingClientRect().top < window.innerHeight - 100) {
-                        reveal.classList.add('active');
+                document.querySelectorAll('.reveal').forEach(el => {
+                    if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+                        el.classList.add('active');
                     }
                 });
             }
             window.addEventListener('scroll', reveal);
-            reveal(); // Initial check on load
+            reveal();
 
             // --- About Me Tabs Logic ---
             const tabButtons = document.querySelectorAll('.tab-btn');
@@ -597,9 +661,7 @@
                     });
                 });
             });
-
         });
     </script>
 </body>
 </html>
-
